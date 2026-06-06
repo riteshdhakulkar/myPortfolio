@@ -1,10 +1,13 @@
-html {
+html, body {
+  overflow-x: hidden;
   scroll-behavior: smooth;
 }
+
+/* ================= NAVBAR ================= */
+
 .navbar {
   width: 100%;
   height: 80px;
-
   position: fixed;
   top: 0;
   left: 0;
@@ -15,21 +18,21 @@ html {
   align-items: center;
 
   padding: 0 10%;
+  box-sizing: border-box;
 
   background: rgba(10, 10, 10, 0.85);
-
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
 
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+/* ================= LOGO ================= */
+
 .logo {
   font-size: 2rem;
   font-weight: 700;
-
   color: white;
-
   cursor: pointer;
 }
 
@@ -37,41 +40,57 @@ html {
   color: #00d4ff;
 }
 
+/* ================= NAV LINKS ================= */
+
 .nav-links {
   display: flex;
   align-items: center;
   gap: 35px;
+  list-style: none;
 }
 
 .nav-links li a {
   color: white;
-
   font-size: 1rem;
   font-weight: 500;
-
-  transition: 0.3s ease;
   text-decoration: none;
+  transition: 0.3s ease;
 }
 
 .nav-links li a:hover {
   color: #00d4ff;
 }
 
+/* ================= RIGHT CONTROLS ================= */
+
+.right-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.theme-btn {
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid gray;
+  background: transparent;
+  color: white;
+}
+
+/* ================= HAMBURGER ================= */
+
 .menu-icon {
   display: none;
-
   color: white;
   font-size: 1.8rem;
-
   cursor: pointer;
 }
 
-/* ================================= */
-/* 1280 */
-/* ================================= */
+/* ================= LARGE SCREENS ================= */
 
 @media (max-width: 1280px) {
-
   .navbar {
     padding: 0 7%;
   }
@@ -79,15 +98,9 @@ html {
   .nav-links {
     gap: 28px;
   }
-
 }
 
-/* ================================= */
-/* 1024 */
-/* ================================= */
-
 @media (max-width: 1024px) {
-
   .navbar {
     padding: 0 6%;
   }
@@ -103,14 +116,15 @@ html {
   .nav-links li a {
     font-size: 0.95rem;
   }
-
 }
 
-/* ================================= */
-/* 800 */
-/* ================================= */
+/* ================= MOBILE MENU ================= */
 
 @media (max-width: 800px) {
+
+  .navbar {
+    padding: 0 20px;
+  }
 
   .menu-icon {
     display: block;
@@ -118,11 +132,11 @@ html {
 
   .nav-links {
     position: fixed;
-
     top: 80px;
     right: -100%;
 
-    width: 260px;
+    width: 100%;
+    max-width: 280px;
     height: calc(100vh - 80px);
 
     background: #111;
@@ -147,22 +161,13 @@ html {
   .nav-links li a {
     font-size: 1.05rem;
   }
-
 }
 
-/* ================================= */
-/* 500 */
-/* ================================= */
+/* ================= SMALL MOBILE ================= */
 
 @media (max-width: 500px) {
-
   .navbar {
     height: 75px;
-    padding: 0 20px;
-  }
-
-  .logo {
-    font-size: 1.5rem;
   }
 
   .menu-icon {
@@ -171,9 +176,7 @@ html {
 
   .nav-links {
     top: 75px;
-
-    width: 100%;
     height: calc(100vh - 75px);
+    max-width: 100%;
   }
-
 }

@@ -1,0 +1,194 @@
+.experience {
+  padding: 100px 10%;
+}
+
+.experience-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.experience-header h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.line {
+  width: 100px;
+  height: 4px;
+
+  background: #00d4ff;
+
+  margin: auto;
+
+  border-radius: 50px;
+}
+
+.timeline {
+  position: relative;
+
+  max-width: 900px;
+
+  margin: auto;
+}
+
+.timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 25px;
+
+  top: 0;
+
+  width: 3px;
+
+  height: 100%;
+
+  background: rgba(0, 212, 255, 0.4);
+}
+
+.timeline-item {
+  position: relative;
+
+  padding-left: 80px;
+
+  margin-bottom: 50px;
+}
+
+.timeline-dot {
+  position: absolute;
+
+  left: 14px;
+  top: 5px;
+
+  width: 24px;
+  height: 24px;
+
+  border-radius: 50%;
+
+  background: #00d4ff;
+
+  box-shadow:
+    0 0 10px #00d4ff,
+    0 0 20px #00d4ff;
+}
+
+.timeline-content {
+  background: #111;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+
+  border-color: #00d4ff;
+}
+
+.duration {
+  color: #00d4ff;
+
+  font-size: 0.9rem;
+
+  display: inline-block;
+
+  margin-bottom: 10px;
+}
+
+.timeline-content h3 {
+  font-size: 1.4rem;
+
+  margin-bottom: 6px;
+}
+
+.timeline-content h4 {
+  color: #bdbdbd;
+
+  margin-bottom: 15px;
+
+  font-weight: 500;
+}
+
+.timeline-content p {
+  color: #a5a5a5;
+
+  line-height: 1.8;
+}
+
+/* ====================== */
+/* 1280 */
+/* ====================== */
+
+@media (max-width: 1280px) {
+
+  .experience {
+    padding: 90px 8%;
+  }
+
+}
+
+/* ====================== */
+/* 1024 */
+/* ====================== */
+
+@media (max-width: 1024px) {
+
+  .experience-header h2 {
+    font-size: 2.5rem;
+  }
+
+}
+
+/* ====================== */
+/* 800 */
+/* ====================== */
+
+@media (max-width: 800px) {
+
+  .timeline-item {
+    padding-left: 65px;
+  }
+
+  .timeline-content h3 {
+    font-size: 1.2rem;
+  }
+
+}
+
+/* ====================== */
+/* 500 */
+/* ====================== */
+
+@media (max-width: 500px) {
+
+  .experience {
+    padding: 80px 20px;
+  }
+
+  .experience-header h2 {
+    font-size: 2rem;
+  }
+
+  .timeline::before {
+    left: 15px;
+  }
+
+  .timeline-dot {
+    left: 4px;
+  }
+
+  .timeline-item {
+    padding-left: 45px;
+  }
+
+  .timeline-content {
+    padding: 18px;
+  }
+
+}

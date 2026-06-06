@@ -1,0 +1,22 @@
+.App {
+  width: 100%;
+}
+/* 🌙 Dark Theme (default) */
+:root[data-theme="dark"] {
+  --bg: #0f0f0f;
+  --text: #ffffff;
+  --card: #1a1a1a;
+}
+
+/* 🌞 Light Theme */
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --text: #111111;
+  --card: #f3f3f3;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s ease;
+}

@@ -1,0 +1,159 @@
+.projects {
+  padding: 100px 10%;
+}
+
+.projects-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.projects-header h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.projects-header p {
+  max-width: 700px;
+  margin: 20px auto 0;
+  color: #bdbdbd;
+  line-height: 1.8;
+}
+
+.line {
+  width: 100px;
+  height: 4px;
+  background: #00d4ff;
+  margin: auto;
+  border-radius: 20px;
+}
+
+/* GRID */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 35px;
+}
+
+/* CARD */
+.project-card {
+  background: #111;
+  padding: 30px;
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #00d4ff;
+  box-shadow: 0 0 25px rgba(0,212,255,0.15);
+}
+
+.project-top h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.project-top p {
+  color: #bdbdbd;
+  line-height: 1.8;
+}
+
+/* TECH */
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tech-stack span {
+  background: rgba(0,212,255,0.12);
+  color: #00d4ff;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(0,212,255,0.25);
+}
+
+/* LINKS */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.project-links a,
+.preview-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.project-links a:hover,
+.preview-btn:hover {
+  background: #00d4ff;
+  color: black;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 800px;
+  background: #111;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.modal-image img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.modal-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-controls button {
+  padding: 10px 15px;
+  background: #00d4ff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+@media (max-width: 768px) {
+  .projects {
+    padding: 80px 5%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr; /* force single column */
+  }
+
+  .project-card {
+    width: 100%;
+    margin: 0 auto; /* ensures center */
+  }
+}

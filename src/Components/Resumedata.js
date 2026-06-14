@@ -187,7 +187,7 @@ export const certifications = [
 ];
  
 export const stats = [
-  { label: "Projects Deployed", value: 2, suffix: "+" },
+  { label: "Projects Deployed", value: 3, suffix: "+" },
   { label: "Technologies Mastered", value: 15, suffix: "+" },
   { label: "Certifications", value: 5, suffix: "" },
   { label: "Leadership Roles", value: 3, suffix: "" },
